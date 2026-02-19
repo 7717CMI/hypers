@@ -260,10 +260,7 @@ export const useDashboardStore = create<DashboardStore>((set, get) => ({
         // Use current segment type if it has volume data, otherwise find the first one that does
         let targetSegmentType = state.filters.segmentType
         if (!volumeSegmentTypes.has(targetSegmentType)) {
-          // Try "By Product Type" first for backwards compatibility
-          if (volumeSegmentTypes.has('By Product Type')) {
-            targetSegmentType = 'By Product Type'
-          } else if (volumeSegmentTypes.size > 0) {
+          if (volumeSegmentTypes.size > 0) {
             // Use the first segment type that has volume records
             targetSegmentType = Array.from(volumeSegmentTypes)[0]
           } else if (allSegmentTypes.length > 0) {

@@ -1440,9 +1440,9 @@ export async function processJsonDataAsync(
     
     // Build metadata
     const metadata: Metadata = {
-      market_name: 'Pyridine and Derivatives (Picoline) Market',
+      market_name: 'Radio Therapy Market',
       market_type: 'Market Analysis',
-      industry: 'Chemicals & Materials',
+      industry: 'Healthcare & Medical Devices',
       years: allYears,
       start_year: startYear,
       base_year: baseYear,
