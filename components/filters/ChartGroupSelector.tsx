@@ -8,7 +8,7 @@ import { BarChart3, Target, ClipboardList, type LucideIcon } from 'lucide-react'
 const iconMap: Record<ChartGroupId, LucideIcon> = {
   'market-analysis': BarChart3,
   'coherent-opportunity': Target,
-  'customer-intelligence': ClipboardList,
+  'distributor-intelligence': ClipboardList,
 }
 
 export function ChartGroupSelector() {

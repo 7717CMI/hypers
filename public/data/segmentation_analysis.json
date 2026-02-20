@@ -1,147 +1,49 @@
 {
   "Global": {
-    "By Radiation Therapy Modality": {
-      "External Beam Radiation Therapy": {
-        "Photon Beam Therapy": {},
-        "Proton Beam Therapy": {},
-        "Heavy Ion Therapy": {},
-        "Electron Beam Therapy": {}
+    "By Component": {
+      "System/Devices": {
+        "Hyperspectral Camera Modules": {
+          "Pushbroom (Line-Scan)": {},
+          "Snapshot": {},
+          "Others (Whiskbroom (Point-Scan) & Others)": {}
+        },
+        "Hyperspectral Imaging Spectrometers": {},
+        "Microscope-Integrated Hyperspectral Imaging Systems": {},
+        "Others": {}
       },
-      "Internal Radiation Therapy (Brachytherapy)": {},
-      "Systemic Radiation Therapy": {
-        "Radioligand Therapy": {},
-        "Radiopharmaceutical Therapy": {},
-        "Targeted Radioligand Therapy": {},
-        "Alpha and Beta Emitting Therapies": {}
+      "Accessories": {
+        "Optical Gratings": {},
+        "Optical Filters & Coatings": {},
+        "Precision Lenses": {},
+        "Others (Detectors and Sensors & Others)": {}
       }
     },
-    "By Technology Platform": {
-      "Particle Beam Technologies": {
-        "Cyclotron Based Proton Systems": {},
-        "Synchrotron Based Proton Systems": {},
-        "Carbon Ion Therapy Systems": {},
-        "Compact Proton Therapy Systems": {}
-      },
-      "Photon Based Technologies": {
-        "Intensity Modulated Radiation Therapy": {},
-        "Image Guided Radiation Therapy": {},
-        "Stereotactic Radiosurgery": {},
-        "Stereotactic Body Radiation Therapy": {}
-      },
-      "Hybrid and Advanced Technologies": {
-        "MR Guided Radiotherapy": {},
-        "AI Integrated Adaptive Radiotherapy": {},
-        "Image Fusion and Real Time Tracking Systems": {}
+    "By Spectral Range": {
+      "Visible (VIS)": {},
+      "Near-Infrared (NIR)": {},
+      "Short-Wave Infrared (SWIR)": {},
+      "Others (Mid-Wave Infrared (MWIR) & Others)": {}
+    },
+    "By Application": {
+      "Research": {},
+      "Clinical Applications": {
+        "Surgical Guidance / Intraoperative Imaging": {},
+        "Disease Diagnosis & Detection": {
+          "Tumor detection (cancer identification)": {},
+          "Skin and tissue analysis (melanoma, burns, ulcers)": {},
+          "Others (Gastrointestinal imaging (endoscopy) & Others)": {}
+        },
+        "Wound Assessment & Monitoring": {},
+        "Other (Oxygenation & Hemodynamics Monitoring & Others)": {}
       }
-    },
-    "By Equipment Type": {
-      "Treatment Delivery Systems": {
-        "Proton Therapy Systems": {},
-        "Linear Accelerators": {},
-        "Gamma Knife Systems": {},
-        "CyberKnife Systems": {}
-      },
-      "Imaging and Simulation Systems": {
-        "CT Simulators": {},
-        "MRI Simulators": {},
-        "PET CT Systems": {}
-      },
-      "Auxiliary and Supporting Equipment": {
-        "Patient Positioning Systems": {},
-        "Beam Modulation and Collimation Systems": {},
-        "Dosimetry and Quality Assurance Devices": {}
-      }
-    },
-    "By Software Solutions": {
-      "Treatment Planning Software": {
-        "Particle Beam Treatment Planning": {},
-        "Adaptive Treatment Planning": {},
-        "Dose Calculation and Optimization Software": {}
-      },
-      "Oncology Information Systems": {
-        "Radiation Oncology Information Systems": {},
-        "Workflow and Patient Data Management": {},
-        "Cloud Based Oncology Platforms": {}
-      },
-      "AI and Advanced Analytics": {
-        "AI Driven Contouring and Segmentation": {},
-        "Predictive Treatment Outcome Modeling": {},
-        "Clinical Decision Support Systems": {}
-      },
-      "Imaging and Visualization Software": {
-        "Multi Modal Image Fusion": {},
-        "Real Time Tumor Tracking": {},
-        "Motion Management Software": {}
-      }
-    },
-    "By Services": {
-      "Clinical and Operational Services": {
-        "Installation and Commissioning": {},
-        "Preventive and Predictive Maintenance": {},
-        "System Upgrades and Modernization": {}
-      },
-      "Digital and Data Services": {
-        "Remote Monitoring and Diagnostics": {},
-        "Software Subscription and Licensing": {},
-        "Cloud Hosting and Cybersecurity Services": {}
-      },
-      "Clinical Support and Training": {
-        "Physician and Technician Training": {},
-        "Treatment Planning Support Services": {},
-        "Clinical Workflow Optimization": {}
-      },
-      "Consulting and Partnership Services": {
-        "Radiotherapy Center Planning": {},
-        "Public Private Partnership Models": {},
-        "Managed Services for Oncology Centers": {}
-      }
-    },
-    "By Emerging Product Focus": {
-      "Particle Beam Therapy": {
-        "Proton Therapy for Pediatric Oncology": {},
-        "Carbon Ion Therapy for Radio Resistant Tumors": {}
-      },
-      "Radioligand Therapy": {
-        "Diagnostic Radioligands": {},
-        "Therapeutic Radioligands": {},
-        "Theranostics Based Treatment Models": {}
-      },
-      "Combination Therapy Approaches": {
-        "Radiotherapy plus Immunotherapy": {},
-        "Radioligand plus External Beam Therapy": {}
-      }
-    },
-    "By Indication": {
-      "Brain Tumors": {},
-      "Head and Neck Cancer": {},
-      "Cervical Cancer": {},
-      "Lung Cancer": {},
-      "Breast Cancer": {},
-      "Prostate Cancer": {},
-      "Liver Cancer": {},
-      "Gynecological Cancers": {},
-      "Colorectal Cancer": {},
-      "Others (Osteosarcoma, Rare Cancer, etc.)": {}
-    },
-    "By Gender": {
-      "Male": {},
-      "Female": {}
-    },
-    "By Age Group": {
-      "Pediatric and Children": {},
-      "Adults": {}
     },
     "By End User": {
-      "Healthcare Providers (Private)": {
-        "Hospitals": {},
-        "Specialty Oncology Centers": {},
-        "Private Cancer Care Networks": {}
-      },
-      "Government and Public Health Systems (Public)": {},
-      "Research and Academic Institutions": {
-        "Particle Therapy Research Centers": {},
-        "Clinical Trial Organizations": {}
-      }
+      "Hospitals": {},
+      "Specialty Surgical Centers": {},
+      "Cancer Treatment Centers": {},
+      "Ophthalmology Clinics": {},
+      "Biotechnology & Pharmaceutical Companies": {},
+      "Others Academic & Research Institutes": {}
     },
     "By Region": {
       "North America": {

@@ -1151,6 +1151,18 @@ async function processSegmentTypeAsync(
           cagr = data.CAGR
         }
       }
+
+      // If CAGR is still 0, calculate from time series
+      if (cagr === 0 && allYears.length >= 2) {
+        const tsStartYear = Math.min(...allYears)
+        const tsEndYear = Math.max(...allYears)
+        const startVal = timeSeries[tsStartYear] || 0
+        const endVal = timeSeries[tsEndYear] || 0
+        const numYears = tsEndYear - tsStartYear
+        if (startVal > 0 && endVal > 0 && numYears > 0) {
+          cagr = (Math.pow(endVal / startVal, 1 / numYears) - 1) * 100
+        }
+      }
       
       records.push({
         geography,
@@ -1423,15 +1435,25 @@ export async function processJsonDataAsync(
       }
     }
     
-    // Calculate market share for each record
+    // Calculate market share per segment type (so shares add to 100% within each type)
     const calculateMarketShare = (records: DataRecord[], year: number) => {
-      const yearTotal = records.reduce((sum, r) => sum + (r.time_series[year] || 0), 0)
+      // Group records by segment_type
+      const bySegmentType = new Map<string, DataRecord[]>()
       records.forEach(record => {
-        const value = record.time_series[year] || 0
-        record.market_share = yearTotal > 0 ? (value / yearTotal) * 100 : 0
+        const st = record.segment_type
+        if (!bySegmentType.has(st)) bySegmentType.set(st, [])
+        bySegmentType.get(st)!.push(record)
+      })
+      // Calculate share within each segment type
+      bySegmentType.forEach((typeRecords) => {
+        const yearTotal = typeRecords.reduce((sum, r) => sum + (r.time_series[year] || 0), 0)
+        typeRecords.forEach(record => {
+          const value = record.time_series[year] || 0
+          record.market_share = yearTotal > 0 ? (value / yearTotal) * 100 : 0
+        })
       })
     }
-    
+
     // Calculate market share for base year
     calculateMarketShare(valueRecords, baseYear)
     if (volumeRecords.length > 0) {
@@ -1440,7 +1462,7 @@ export async function processJsonDataAsync(
     
     // Build metadata
     const metadata: Metadata = {
-      market_name: 'Radio Therapy Market',
+      market_name: 'Hyperspectral Imaging Market',
       market_type: 'Market Analysis',
       industry: 'Healthcare & Medical Devices',
       years: allYears,

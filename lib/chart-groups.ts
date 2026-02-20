@@ -3,7 +3,7 @@
  * Defines the grouping of charts for different analytical perspectives
  */
 
-export type ChartGroupId = 'market-analysis' | 'coherent-opportunity' | 'customer-intelligence'
+export type ChartGroupId = 'market-analysis' | 'coherent-opportunity' | 'distributor-intelligence'
 
 export interface ChartGroup {
   id: ChartGroupId
@@ -29,10 +29,10 @@ export const CHART_GROUPS: ChartGroup[] = [
     icon: '🎯'
   },
   {
-    id: 'customer-intelligence',
-    label: 'Customer Intelligence',
-    description: 'Customer database with proposition tables',
-    charts: ['customer-intelligence', 'customer-intelligence-database'],
+    id: 'distributor-intelligence',
+    label: 'Distributor Intelligence',
+    description: 'Distributor database with contact details',
+    charts: ['distributor-intelligence'],
     icon: '📋'
   }
 ]

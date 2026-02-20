@@ -11,84 +11,84 @@ interface DistributorData {
 
 const sampleDistributorData: DistributorData[] = [
   {
-    companyName: 'MedRad Global Distributors Inc.',
-    headquarters: 'San Francisco, CA, USA',
+    companyName: 'Headwall Photonics Inc.',
+    headquarters: 'Bolton, MA, USA',
     geographicalPresence: 'North America, Europe, Asia Pacific',
-    productCategory: 'Linear Accelerators, Treatment Planning Software',
-    emailAddress: 'info@medradglobal.com',
-    phoneWhatsApp: '+1 415-555-0100'
+    productCategory: 'Hyperspectral Camera Modules, Pushbroom Sensors, SWIR Imaging Systems',
+    emailAddress: 'info@headwallphotonics.com',
+    phoneWhatsApp: '+1 978-353-4050'
   },
   {
-    companyName: 'OncoSupply International',
-    headquarters: 'London, UK',
-    geographicalPresence: 'Europe, Middle East, Africa',
-    productCategory: 'Proton Therapy Systems, Dosimetry Equipment',
-    emailAddress: 'contact@oncosupplyintl.com',
-    phoneWhatsApp: '+44 20 7946 0958'
+    companyName: 'Specim Spectral Imaging Ltd.',
+    headquarters: 'Oulu, Finland',
+    geographicalPresence: 'Europe, North America, Asia Pacific',
+    productCategory: 'Pushbroom Line-Scan Cameras, NIR/SWIR Spectrometers, Microscope-Integrated HSI Systems',
+    emailAddress: 'sales@specim.com',
+    phoneWhatsApp: '+358 10 424 4400'
   },
   {
-    companyName: 'Asia Pacific RadTech Solutions',
-    headquarters: 'Singapore',
-    geographicalPresence: 'Asia Pacific, Middle East',
-    productCategory: 'CT Simulators, Patient Positioning Systems',
-    emailAddress: 'sales@apradtech.com.sg',
-    phoneWhatsApp: '+65 6234 5678'
-  },
-  {
-    companyName: 'RadOnc Distribution Network',
-    headquarters: 'Toronto, Canada',
-    geographicalPresence: 'North America',
-    productCategory: 'Brachytherapy Systems, Quality Assurance Devices',
-    emailAddress: 'info@radoncdist.ca',
-    phoneWhatsApp: '+1 416-555-0200'
-  },
-  {
-    companyName: 'European RadTherapy Supplies',
-    headquarters: 'Berlin, Germany',
-    geographicalPresence: 'Europe',
-    productCategory: 'MRI Simulators, Beam Modulation Systems',
-    emailAddress: 'vertrieb@euradtherapy.de',
-    phoneWhatsApp: '+49 30 1234 5678'
-  },
-  {
-    companyName: 'LatAm Oncology Equipment Co.',
-    headquarters: 'Sao Paulo, Brazil',
-    geographicalPresence: 'Latin America',
-    productCategory: 'Gamma Knife Systems, CyberKnife Systems',
-    emailAddress: 'contato@latamoncology.com.br',
-    phoneWhatsApp: '+55 11 3456 7890'
-  },
-  {
-    companyName: 'Middle East RadMed Trading',
-    headquarters: 'Dubai, UAE',
-    geographicalPresence: 'Middle East, Africa',
-    productCategory: 'Radiation Oncology Information Systems, Software Solutions',
-    emailAddress: 'sales@meradmed.ae',
-    phoneWhatsApp: '+971 4 123 4567'
-  },
-  {
-    companyName: 'Pacific Proton Healthcare',
-    headquarters: 'Tokyo, Japan',
-    geographicalPresence: 'Asia Pacific',
-    productCategory: 'Cyclotron Based Proton Systems, Carbon Ion Therapy Systems',
-    emailAddress: 'info@pacificproton.jp',
-    phoneWhatsApp: '+81 3 5678 9012'
-  },
-  {
-    companyName: 'AfriRad Medical Solutions',
-    headquarters: 'Johannesburg, South Africa',
-    geographicalPresence: 'Africa, Middle East',
-    productCategory: 'Linear Accelerators, Treatment Delivery Systems',
-    emailAddress: 'sales@afrirad.co.za',
-    phoneWhatsApp: '+27 11 234 5678'
-  },
-  {
-    companyName: 'NordicRad Instruments AB',
-    headquarters: 'Stockholm, Sweden',
+    companyName: 'Norsk Elektro Optikk AS (NEO)',
+    headquarters: 'Skedsmokorset, Norway',
     geographicalPresence: 'Europe, North America',
-    productCategory: 'Adaptive Treatment Planning, AI Analytics Software',
-    emailAddress: 'info@nordicrad.se',
-    phoneWhatsApp: '+46 8 765 4321'
+    productCategory: 'Hyperspectral Imaging Cameras, Airborne HSI Systems, Optical Gratings',
+    emailAddress: 'neo@neo.no',
+    phoneWhatsApp: '+47 63 87 87 00'
+  },
+  {
+    companyName: 'Resonon Inc.',
+    headquarters: 'Bozeman, MT, USA',
+    geographicalPresence: 'North America, Latin America',
+    productCategory: 'Benchtop Hyperspectral Imaging Systems, Pushbroom Cameras, HSI Software',
+    emailAddress: 'info@resonon.com',
+    phoneWhatsApp: '+1 406-586-3356'
+  },
+  {
+    companyName: 'BaySpec Inc.',
+    headquarters: 'San Jose, CA, USA',
+    geographicalPresence: 'North America, Asia Pacific, Europe',
+    productCategory: 'Snapshot Hyperspectral Cameras, OCI Spectrometers, Optical Filters & Coatings',
+    emailAddress: 'info@bayspec.com',
+    phoneWhatsApp: '+1 408-512-5928'
+  },
+  {
+    companyName: 'Photon etc.',
+    headquarters: 'Montreal, Canada',
+    geographicalPresence: 'North America, Europe',
+    productCategory: 'Hyperspectral Imaging Spectrometers, Precision Lenses, Optical Filters',
+    emailAddress: 'info@photonetc.com',
+    phoneWhatsApp: '+1 514-385-9555'
+  },
+  {
+    companyName: 'Cubert GmbH',
+    headquarters: 'Ulm, Germany',
+    geographicalPresence: 'Europe, Middle East & Africa',
+    productCategory: 'Snapshot Hyperspectral Cameras, VIS/NIR Imaging Modules, HSI Accessories',
+    emailAddress: 'info@cubert-hyperspectral.com',
+    phoneWhatsApp: '+49 731 259086 0'
+  },
+  {
+    companyName: 'ITRES Research Ltd.',
+    headquarters: 'Calgary, Canada',
+    geographicalPresence: 'North America, Asia Pacific, Middle East',
+    productCategory: 'Airborne Hyperspectral Sensors, SWIR Cameras, Precision Optical Components',
+    emailAddress: 'info@itres.com',
+    phoneWhatsApp: '+1 403-250-9944'
+  },
+  {
+    companyName: 'Telops Inc.',
+    headquarters: 'Quebec City, Canada',
+    geographicalPresence: 'North America, Europe, Asia Pacific',
+    productCategory: 'MWIR Hyperspectral Cameras, Imaging Spectrometers, Detectors and Sensors',
+    emailAddress: 'info@telops.com',
+    phoneWhatsApp: '+1 418-864-7808'
+  },
+  {
+    companyName: 'Surface Optics Corporation',
+    headquarters: 'San Diego, CA, USA',
+    geographicalPresence: 'North America, Middle East & Africa',
+    productCategory: 'Hyperspectral Imaging Systems, Optical Coatings, Medical HSI Devices',
+    emailAddress: 'info@surfaceoptics.com',
+    phoneWhatsApp: '+1 858-675-7404'
   }
 ]
 
